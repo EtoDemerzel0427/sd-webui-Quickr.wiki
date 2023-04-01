@@ -1,0 +1,1 @@
+Here is the Wiki for the development of `sd-webui-Quickr`.
